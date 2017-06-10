@@ -33,5 +33,5 @@ If no error occurred, plot will be saved as '_legend_of_plot.pdf_'
 * *lw_ref (optional)* : Line width of reference dashed line.
 * *lw_bf (optional)* : Line width of verticle line.
 * *bf_x (optional)* : x-axis correction for placing Bayes factor values.(0.1<bf_x<0.4)
-* *bf_y (optional)* : y-axis correction for placing Bayes factor values.(0.1<bf_x<0.4)
+* *bf_y (optional)* : y-axis correction for placing Bayes factor values.(0.1<bf_y<0.4)
 * *color (optional)* : Color of evidence points('r','g','b')
