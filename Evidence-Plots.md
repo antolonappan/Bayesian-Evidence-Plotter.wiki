@@ -23,10 +23,15 @@ Bayesian statistics plays an important role in data analysis. Particularly in th
 `fig.plot()`
 
 If no error occurred, plot will be saved as '_legend_of_plot.pdf_'
-
+![](https://github.com/antolonappan/Bayesian-Evidence-Plotter/blob/master/legend_of_plot.png)
 
 ### Plotter 
 `plotter(model_file,evidence_file,plotlabel,lw_ref=0.3,lw_bf=0.2,bf_x=0.2,bf_y=0.2,color='r')`
 * *model_file* : File containing model names.
 * *evidence_file* : File containing log evidence values.
-* 
+* *plotlabel* : Legend of the plot, for example data used for comparing models.
+* *lw_ref (optional)* : Line width of reference dashed line.
+* *lw_bf (optional)* : Line width of verticle line.
+* *bf_x (optional)* : x-axis correction for placing Bayes factor values.(0.1<bf_x<0.4)
+* *bf_y (optional)* : y-axis correction for placing Bayes factor values.(0.1<bf_x<0.4)
+* *color (optional)* : Color of evidence points('r','g','b')
