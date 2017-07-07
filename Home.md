@@ -13,7 +13,7 @@ Bayesian statistics plays an important role in data analysis. Particularly in th
 : Text file containing models name or label each separated by a line. The user can include LaTex format here. **_First entry of this file must be the reference model with which Bayes factor is to be determined_**.
 
 * **EvidenceXXX.txt**
-: Text file containing models log-evidence in the same order of _ModelXX.txt_
+: Text file containing models' log-evidence in the same order of _ModelXX.txt_
 
 ### Using evidence_plotter
 `from evidence_plotter import plotter`
