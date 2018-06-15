@@ -37,8 +37,8 @@ Default Values
 * **linec** : The options are _'colored'_ and _'black'_. _colored_ makes the evidence line same color as the buble. _black_ plots the line in black color but the buble remains colored. **_linec_ won't work if the argument _'color'_ is _'bw'_**.
 * **lw_ref (optional)** : Line width of reference dashed line.
 * **lw_bf (optional)** : Line width of verticle line.
-* **bf_x (optional)** : x-axis correction for placing Bayes factor values.(0.1<bf_x<0.4)
-* **bf_y (optional)** : y-axis correction for placing Bayes factor values.(0.1<bf_y<0.4)
+* **bf_x (optional)** : x-axis tuning for placing Bayes factor values.(0.1<bf_x<0.4)
+* **bf_y (optional)** : y-axis tuning for placing Bayes factor values.(0.1<bf_y<0.4)
 * **ts (optional)** : Font size and title size
 
 Other properties of this class are Jef_color, Jef_black, and Jef_marker. This is not user accessible, So if the user wants to change those properties change it from the script. 
