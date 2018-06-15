@@ -34,7 +34,10 @@ If no error occurred, plot will be saved as '_legend_of_plot.pdf_'
 * *lw_bf (optional)* : Line width of verticle line.
 * *bf_x (optional)* : x-axis correction for placing Bayes factor values.(0.1<bf_x<0.4)
 * *bf_y (optional)* : y-axis correction for placing Bayes factor values.(0.1<bf_y<0.4)
-* *color (optional)* : Color of evidence points('r','g','b')
+* *color* : The avialable options are _'color'_ and _'bw'_, _'color'_ makes a color plot whereas _'bw'_ makes a black and white plot.
+* *linec* : The options are _'colored'_ and _'black'_. _colored_ makes the evidence line same color as the buble. _black_ plots the line in black color but the buble remains colored. **_linec_ won't work if the argument _'color'_ is _'bw'_**
+Other properties of this class are Jef_color, Jef_black and Jef_marker. This are not user accessible, So if user want to change those properties change it from the script. 
 
-### How to read plot
-For a particular model, if the evidence point is above the reference dashed line the Bayes factor tells the evidence of that model against the reference model, else it's the evidence of the reference model against that model. For evidence scale, please refer _Jeffrey's scale_
+
+### How to read the plot
+For a particular model, if the evidence point is above the reference dashed line the Bayes factor tells the evidence of that model against the reference model, else it's the evidence of the reference model against that model. For evidence scale, please refer to _Jeffrey's scale_
