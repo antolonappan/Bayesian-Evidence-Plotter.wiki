@@ -26,18 +26,22 @@ If no error occurred, plot will be saved as '_legend_of_plot.pdf_'
 ![](https://github.com/antolonappan/Bayesian-Evidence-Plotter/blob/master/legend_of_plot.png)
 
 ### Plotter 
-`plotter(model_file,evidence_file,plotlabel,lw_ref=0.3,lw_bf=0.2,bf_x=0.2,bf_y=0.2,color='r')`
-* *model_file* : File containing model names.
-* *evidence_file* : File containing log evidence values.
-* *plotlabel* : Legend of the plot, for example data used for comparing models.
-* *lw_ref (optional)* : Line width of reference dashed line.
-* *lw_bf (optional)* : Line width of verticle line.
-* *bf_x (optional)* : x-axis correction for placing Bayes factor values.(0.1<bf_x<0.4)
-* *bf_y (optional)* : y-axis correction for placing Bayes factor values.(0.1<bf_y<0.4)
-* *color* : The avialable options are _'color'_ and _'bw'_, _'color'_ makes a color plot whereas _'bw'_ makes a black and white plot.
-* *linec* : The options are _'colored'_ and _'black'_. _colored_ makes the evidence line same color as the buble. _black_ plots the line in black color but the buble remains colored. **_linec_ won't work if the argument _'color'_ is _'bw'_**.
+Default Values
 
-Other properties of this class are Jef_color, Jef_black and Jef_marker. This are not user accessible, So if user want to change those properties change it from the script. 
+`plotter(model_file, evidence_file, plotlabel, linec='black', lw_ref=0.3, lw_bf=0.2, bf_x=0.2, bf_y=0.2, color='color', ts=10)`
+
+* **model_file** : File containing model names.
+* **evidence_file** : File containing log evidence values.
+* **plotlabel** : Legend of the plot, for example data used for comparing models.
+* **color** : The avialable options are _'color'_ and _'bw'_, _'color'_ makes a color plot whereas _'bw'_ makes a black and white plot.
+* **linec** : The options are _'colored'_ and _'black'_. _colored_ makes the evidence line same color as the buble. _black_ plots the line in black color but the buble remains colored. **_linec_ won't work if the argument _'color'_ is _'bw'_**.
+* **lw_ref (optional)** : Line width of reference dashed line.
+* **lw_bf (optional)** : Line width of verticle line.
+* **bf_x (optional)** : x-axis correction for placing Bayes factor values.(0.1<bf_x<0.4)
+* **bf_y (optional)** : y-axis correction for placing Bayes factor values.(0.1<bf_y<0.4)
+* **ts (optional)** : Font size and title size
+
+Other properties of this class are Jef_color, Jef_black, and Jef_marker. This is not user accessible, So if the user wants to change those properties change it from the script. 
 
 
 ### How to read the plot
