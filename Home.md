@@ -28,7 +28,7 @@ If no error occurred, plot will be saved as '_legend_of_plot.pdf_'
 ### Plotter 
 Default Values
 
-`plotter(model_file, evidence_file, plotlabel, linec='black', lw_ref=0.3, lw_bf=0.2, bf_x=0.2, bf_y=0.2, color='color', ts=10)`
+`plotter(model_file, evidence_file, plotlabel, color='color', linec='black', lw_ref=0.3, lw_bf=0.2, bf_x=0.2, bf_y=0.2,  ts=10)`
 
 * **model_file** : File containing model names.
 * **evidence_file** : File containing log evidence values.
